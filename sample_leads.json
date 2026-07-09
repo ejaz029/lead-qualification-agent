@@ -1,0 +1,47 @@
+[
+  {
+    "name": "John Smith",
+    "company": "ABC Pvt Ltd",
+    "role": "CTO",
+    "company_size": 250,
+    "budget": "High",
+    "interest": "Looking for AI Automation",
+    "notes": "Requested Demo"
+  },
+  {
+    "name": "Sara Lee",
+    "company": "GreenTech Solutions",
+    "role": "Head of Operations",
+    "company_size": 45,
+    "budget": "Medium",
+    "interest": "Needs process optimization",
+    "notes": "Interested in case studies"
+  },
+  {
+    "name": "David Kim",
+    "company": "RetailOne",
+    "role": "Product Manager",
+    "company_size": 1200,
+    "budget": "Low",
+    "interest": "Exploring AI use cases",
+    "notes": "Not urgent"
+  },
+  {
+    "name": "Priya Shah",
+    "company": "FinEdge Capital",
+    "role": "VP of Finance",
+    "company_size": 320,
+    "budget": "High",
+    "interest": "Risk management automation",
+    "notes": "Has executive approval for pilot"
+  },
+  {
+    "name": "Marcus Chen",
+    "company": "EduWave",
+    "role": "Director of Operations",
+    "company_size": 85,
+    "budget": "Medium",
+    "interest": "Improving learner engagement",
+    "notes": "Needs ROI justification"
+  }
+]

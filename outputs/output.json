@@ -1,0 +1,52 @@
+[
+  {
+    "name": "John Smith",
+    "company": "ABC Pvt Ltd",
+    "score": 90,
+    "tier": "Hot",
+    "confidence": 0.9,
+    "reason": "Strong company fit, high budget, and clear buying intent with a requested demo",
+    "next_action": "Schedule demo and discuss implementation details",
+    "error": null
+  },
+  {
+    "name": "Sara Lee",
+    "company": "GreenTech Solutions",
+    "score": 80,
+    "tier": "Warm",
+    "confidence": 0.8,
+    "reason": "Company size and role indicate potential for process optimization, with medium budget and expressed interest in case studies",
+    "next_action": "Schedule a call to discuss case studies and process optimization needs",
+    "error": null
+  },
+  {
+    "name": "David Kim",
+    "company": "RetailOne",
+    "score": 40,
+    "tier": "Cold",
+    "confidence": 0.7,
+    "reason": "Low budget and not urgent, but company size and role are a good fit",
+    "next_action": "Nurture lead with educational content",
+    "error": null
+  },
+  {
+    "name": "Priya Shah",
+    "company": "FinEdge Capital",
+    "score": 90,
+    "tier": "Hot",
+    "confidence": 0.95,
+    "reason": "Strong company fit, high budget, and clear buying intent for risk management automation, with executive approval for a pilot",
+    "next_action": "Schedule a demo to discuss pilot implementation details",
+    "error": null
+  },
+  {
+    "name": "Marcus Chen",
+    "company": "EduWave",
+    "score": 80,
+    "tier": "Warm",
+    "confidence": 0.8,
+    "reason": "Strong company fit and buying intent, with a decision maker role, but requires ROI justification",
+    "next_action": "Schedule a call to discuss ROI and provide case studies",
+    "error": null
+  }
+]

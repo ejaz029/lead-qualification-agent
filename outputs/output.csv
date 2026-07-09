@@ -1,0 +1,6 @@
+name,company,score,tier,confidence,reason,next_action,error
+John Smith,ABC Pvt Ltd,90,Hot,0.9,"Strong company fit, high budget, and clear buying intent with a requested demo",Schedule demo and discuss implementation details,
+Sara Lee,GreenTech Solutions,80,Warm,0.8,"Company size and role indicate potential for process optimization, with medium budget and expressed interest in case studies",Schedule a call to discuss case studies and process optimization needs,
+David Kim,RetailOne,40,Cold,0.7,"Low budget and not urgent, but company size and role are a good fit",Nurture lead with educational content,
+Priya Shah,FinEdge Capital,90,Hot,0.95,"Strong company fit, high budget, and clear buying intent for risk management automation, with executive approval for a pilot",Schedule a demo to discuss pilot implementation details,
+Marcus Chen,EduWave,80,Warm,0.8,"Strong company fit and buying intent, with a decision maker role, but requires ROI justification",Schedule a call to discuss ROI and provide case studies,
